@@ -459,3 +459,64 @@ print(reverse_numbers)
 numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 copy_numbers = numbers[:]
 print(copy_numbers)
+
+
+my_list = [1, 2, 3, 4, 5]
+my_list.clear()  # Очищає список, видаляючи всі елементи
+# my_list.clear().append(6)  # Викличе помилку, оскільки clear() повертає None
+my_list.append(6)  # Працює правильно
+print(my_list)  # Виведе [6]
+
+my_next_list = [1, 2, 3, 4, 5]  
+# print(my_next_list.clear())  # Виведе None, оскільки clear() не повертає значення
+my_next_list.clear()  # Очищає список, видаляючи всі елементи
+print(my_next_list)  # Виведе [], оскільки список тепер порожній
+# print(my_next_list.append(6))  # Виведе None, оскільки append() не повертає значення
+my_next_list.append(6)  # Працює правильно
+print(my_next_list)  # Виведе [6]
+
+my_new_list = []
+print(my_new_list.append(1))  # Виведе None, оскільки append() не повертає значення
+
+
+sort_topic = [3, 1, 4, 1, 5, 9, 2]
+sort_topic.sort()  # Сортує список на місці
+print(sort_topic)  # Виведе [1, 1, 2, 3, 4, 5, 9]
+
+sort_chars = ["banana", "apple", "cherry"]
+sort_chars.sort()
+print(sort_chars)  # Виведе ['apple', 'banana', 'cherry']
+
+a = [3, 1, 2]
+a_sorted = a.sort()  # Сортує список на місці, але повертає None
+print(a)  # [1, 2, 3]
+
+b = [3, 1, 2]
+b_sorted = sorted(b)  # Повертає новий відсортований список
+print(b_sorted)  # [1, 2, 3]
+print(b)
+
+person = {"name": "Alice", "age": 25, "city": "New York"}
+person.pop("age")  # Видаляє ключ "age" і повертає його значення
+print(person)  # Виведе {'name': 'Alice', 'city': 'New York'}
+
+person_2 = {"name": "Bob", "age": 30, "city": "Los Angeles"}
+age_value = person_2.pop("age")  # Видаляє ключ "age"
+print(age_value)  # Виведе 30
+print(person_2)  # Виведе {'name': 'Bob', 'city':
+
+
+my_set = {1, 2, 3}
+my_set.add(4)  # Додає елемент 4 до множини
+print(my_set)  # Виведе {1, 2, 3, 4}
+
+added_element = my_set.add(5)  # Додає елемент 5 до множини
+print(added_element)  # Виведе None, оскільки add() не повертає значення
+print(my_set)  # Виведе {1, 2, 3, 4, 5}
+
+my_set.remove(3)  # Видаляє елемент 3 з множини
+print(my_set)  # Виведе {1, 2, 4, 5}
+
+removed_element = my_set.remove(2)  # Видаляє елемент 2 з множини
+print(removed_element)  # Виведе None, оскільки remove() не повертає значення
+print(my_set)  # Виведе {1, 4, 5}
