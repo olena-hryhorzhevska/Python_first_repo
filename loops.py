@@ -253,3 +253,189 @@ match pets:
 #     break # This will raise a SyntaxError because 'break' cannot be used outside of a loop§
 
 
+# name = 'Nikita'
+# new_name = ''
+
+# for char in name:
+#     if char == 'i':
+#         char = char.upper()
+    
+#     new_name += char
+
+# print(new_name)
+
+# name = 'Nikita'
+# new_name = name[0:3] + name[3].upper() + name[4:]
+# new_name2 = ''
+# print(new_name) 
+# index = 0
+
+# for char in name:
+#     if(index == 3):
+#         char = char.upper()
+#     new_name2 += char
+#     index += 1
+
+# while index < len(name):
+#     char = name[index]
+
+#     if(index == 3):
+#         char = char.upper()
+
+#     new_name2 += char    
+#     index += 1    
+
+
+# print(new_name2)
+
+for i in range(2, 10):
+    print(i)
+
+a = range(5) #range(0, 5)
+a = list(a) # [0, 1, 2, 3, 4]
+print(a) 
+
+
+some_list = ["apple", "banana", "cherry"]
+for index, value in enumerate(some_list):
+    print(index, value)
+
+
+
+name = 'Nikita'
+new_name = ''
+
+for index, value in enumerate(name):
+    if(index == 3):
+        value = value.upper()
+    new_name += value
+
+print(new_name)
+
+
+list1 = ["зелене", "стигла", "червоний"]
+list2 = ["яблуко", "вишня", "томат"]
+for number, letter in zip(list1, list2):
+    print(number, letter)
+
+
+list1 = [1, 2, 3]
+list2 = ['a', 'b', 'c', 'd', 'e']
+
+for number, letter in zip(list1, list2):
+    print(number, letter)
+
+
+
+numbers = {
+    1: "one",
+    2: "two",
+    3: "three"
+}
+print(numbers.keys())
+
+# for key in numbers:
+#     print(key)
+
+# for key in numbers.keys():
+#     print(key)
+
+# for val in numbers.values():
+#     print(val)
+
+
+# for key, value in numbers.items():
+#     print(key, value)
+
+
+# val = '22'
+# try:
+#     val = int(val)
+# except ValueError:
+#     print(f"val {val} is not a number")
+# else:
+#     print(val > 0)
+# finally:
+#     print("This will be printed anyway")
+
+
+# age = input("How old are you? ")
+# try:
+#     age = int(age)
+#     if age >= 18:
+#         print("You are adult.")
+#     else:
+#         print("You are infant")
+# except ValueError:
+#     print(f"{age} is not a number")
+
+
+# try:
+#     value_a = input("Enter value a: ")
+#     value_b = input("Enter value b: ")
+
+#     value_x = -value_a / value_b
+
+# except TypeError:
+#     print("Type Error exception block")
+
+#     try:
+#         value_x = -float(value_a) / float(value_b)
+
+#     except ZeroDivisionError:
+#         print("Could not divide by zero")
+
+# else:
+#     print(f'Result X equal {round(value_x, 2)}')
+
+# finally:
+#     print('End of calculation')
+
+
+
+# try:
+#     value_a = input("Enter value a: ")
+#     value_b = input("Enter value b: ")
+
+#     value_x = -value_a / value_b
+
+# except TypeError:
+#     print("Type Error exception block")
+
+#     try:
+#         value_x = -float(value_a) / float(value_b)
+
+#     except ZeroDivisionError:
+#         print("Could not divide by zero")
+
+#     else:
+#         print(f'Result X equal {round(value_x, 2)}')
+
+# else:
+#     print(f'Result X equal {round(value_x, 2)}')
+
+# finally:
+#     print('End of calculation')
+
+
+
+# try:
+#     value_a = input("Enter value a: ")
+#     value_b = input("Enter value b: ")
+
+#     value_x = -float(value_a) / float(value_b)
+
+# except Exception as e:
+#     print(e)
+
+# else:
+#     print(f'Result X equal {round(value_x, 2)}')
+
+# finally:
+#     print('End of calculation')
+
+
+# value_a = input("Enter value a: ")
+# value_b = input("Enter value b: ")
+
+# print(eval(f"{value_a} + {value_b}"))
