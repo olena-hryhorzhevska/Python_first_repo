@@ -439,3 +439,29 @@ print(numbers.keys())
 # value_b = input("Enter value b: ")
 
 # print(eval(f"{value_a} + {value_b}"))
+
+
+
+
+
+# arr = [1, 2, 3]
+
+# try: 
+#     var = int(input("Put a number: "))
+# except Exception as e:
+#     print(e, "Put int")
+
+
+# in_array = var in arr
+# print(in_array)
+
+
+# def func(input: str) -> bool:
+#     try:
+#         input = int(input)
+#     except Exception as e:
+#         print(e, 'Put integer nut a string')
+#     return input in arr
+
+# var = input("Put a number: ")
+# print(func(var))
